@@ -113,7 +113,7 @@ Aplicação completa com frontend e backend integrados.
 
 
 ## 📬 Contato
-- 📧 Email: **luiz.fma201@gmail.com**
+- 📧 Email: **luiz.fma2013@gmail.com**
 - 💼 LinkedIn: *www.linkedin.com/in/luiz-azevedo-dev*
 
 ---
